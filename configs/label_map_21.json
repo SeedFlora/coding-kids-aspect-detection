@@ -1,0 +1,23 @@
+[
+  "admin_service_communication",
+  "age_level_fit",
+  "billing_record_accuracy",
+  "content_structure",
+  "events_competitions",
+  "general_experience",
+  "learning_outcomes",
+  "location_access",
+  "parent_progress_reporting",
+  "physical_environment",
+  "price_value_promotions",
+  "progression_pace",
+  "safety_supervision",
+  "scheduling_availability",
+  "student_engagement",
+  "teacher_care",
+  "teacher_general",
+  "teacher_quality",
+  "teaching_method",
+  "tools_technology",
+  "trial_enrollment"
+]

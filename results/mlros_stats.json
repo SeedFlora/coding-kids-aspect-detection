@@ -1,0 +1,146 @@
+{
+  "Codero": {
+    "n_fit_original": 1708,
+    "n_clones_added": 854,
+    "n_fit_resampled": 2562,
+    "clone_fraction": 0.5,
+    "orig_counts": {
+      "curriculum_and_programs": 464,
+      "facilities_and_environment": 535,
+      "general_experience": 972,
+      "learner_experience": 919,
+      "service_ops_and_value": 383,
+      "teaching_and_instructors": 767
+    },
+    "resampled_counts": {
+      "curriculum_and_programs": 916,
+      "facilities_and_environment": 916,
+      "general_experience": 1463,
+      "learner_experience": 1414,
+      "service_ops_and_value": 916,
+      "teaching_and_instructors": 1273
+    },
+    "orig_max_min_ratio": 2.537859007832898,
+    "resampled_max_min_ratio": 1.5971615720524017
+  },
+  "Coding Bee Academy": {
+    "n_fit_original": 1888,
+    "n_clones_added": 944,
+    "n_fit_resampled": 2832,
+    "clone_fraction": 0.5,
+    "orig_counts": {
+      "curriculum_and_programs": 481,
+      "facilities_and_environment": 596,
+      "general_experience": 1055,
+      "learner_experience": 1026,
+      "service_ops_and_value": 439,
+      "teaching_and_instructors": 838
+    },
+    "resampled_counts": {
+      "curriculum_and_programs": 991,
+      "facilities_and_environment": 991,
+      "general_experience": 1547,
+      "learner_experience": 1551,
+      "service_ops_and_value": 990,
+      "teaching_and_instructors": 1384
+    },
+    "orig_max_min_ratio": 2.4031890660592254,
+    "resampled_max_min_ratio": 1.5666666666666667
+  },
+  "KodeKiddo": {
+    "n_fit_original": 1790,
+    "n_clones_added": 895,
+    "n_fit_resampled": 2685,
+    "clone_fraction": 0.5,
+    "orig_counts": {
+      "curriculum_and_programs": 491,
+      "facilities_and_environment": 560,
+      "general_experience": 1015,
+      "learner_experience": 991,
+      "service_ops_and_value": 422,
+      "teaching_and_instructors": 808
+    },
+    "resampled_counts": {
+      "curriculum_and_programs": 964,
+      "facilities_and_environment": 963,
+      "general_experience": 1487,
+      "learner_experience": 1492,
+      "service_ops_and_value": 963,
+      "teaching_and_instructors": 1358
+    },
+    "orig_max_min_ratio": 2.40521327014218,
+    "resampled_max_min_ratio": 1.54932502596054
+  },
+  "Koding Akademi": {
+    "n_fit_original": 1015,
+    "n_clones_added": 508,
+    "n_fit_resampled": 1523,
+    "clone_fraction": 0.5004926108374385,
+    "orig_counts": {
+      "curriculum_and_programs": 215,
+      "facilities_and_environment": 341,
+      "general_experience": 574,
+      "learner_experience": 529,
+      "service_ops_and_value": 217,
+      "teaching_and_instructors": 442
+    },
+    "resampled_counts": {
+      "curriculum_and_programs": 522,
+      "facilities_and_environment": 554,
+      "general_experience": 830,
+      "learner_experience": 830,
+      "service_ops_and_value": 522,
+      "teaching_and_instructors": 742
+    },
+    "orig_max_min_ratio": 2.6697674418604653,
+    "resampled_max_min_ratio": 1.5900383141762453
+  },
+  "Koding Next": {
+    "n_fit_original": 1133,
+    "n_clones_added": 566,
+    "n_fit_resampled": 1699,
+    "clone_fraction": 0.499558693733451,
+    "orig_counts": {
+      "curriculum_and_programs": 370,
+      "facilities_and_environment": 309,
+      "general_experience": 619,
+      "learner_experience": 603,
+      "service_ops_and_value": 222,
+      "teaching_and_instructors": 465
+    },
+    "resampled_counts": {
+      "curriculum_and_programs": 604,
+      "facilities_and_environment": 603,
+      "general_experience": 928,
+      "learner_experience": 911,
+      "service_ops_and_value": 603,
+      "teaching_and_instructors": 735
+    },
+    "orig_max_min_ratio": 2.7882882882882885,
+    "resampled_max_min_ratio": 1.5389718076285241
+  },
+  "Timedoor Academy": {
+    "n_fit_original": 1729,
+    "n_clones_added": 864,
+    "n_fit_resampled": 2593,
+    "clone_fraction": 0.4997108155002892,
+    "orig_counts": {
+      "curriculum_and_programs": 492,
+      "facilities_and_environment": 503,
+      "general_experience": 989,
+      "learner_experience": 913,
+      "service_ops_and_value": 349,
+      "teaching_and_instructors": 744
+    },
+    "resampled_counts": {
+      "curriculum_and_programs": 901,
+      "facilities_and_environment": 902,
+      "general_experience": 1445,
+      "learner_experience": 1369,
+      "service_ops_and_value": 901,
+      "teaching_and_instructors": 1255
+    },
+    "orig_max_min_ratio": 2.833810888252149,
+    "resampled_max_min_ratio": 1.6037735849056605
+  }
+}

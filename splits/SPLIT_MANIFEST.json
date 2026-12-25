@@ -1,0 +1,74 @@
+{
+  "version": "outer_provider_branch_duplicate_v1",
+  "seed": 42,
+  "preprocessing_fit_rule": "fit IDs only",
+  "source_sha256": "2e1d681fc8f6da6952c5e3334d1de558cf3ae9dd509783217f4ac41284b4297e",
+  "folds": [
+    {
+      "path": "data/splits/outer_codero.json",
+      "sha256": "ab8ed6c9918babe02fa61d8350bc0d939ce06fd201fdd5e64dcc3325654cc685",
+      "provider": "Codero",
+      "counts": {
+        "fit": 1708,
+        "validation": 336,
+        "test": 164,
+        "purged": 29
+      }
+    },
+    {
+      "path": "data/splits/outer_coding_bee_academy.json",
+      "sha256": "dc25baba5d3b0ed3c52160ad3704a01cf837487b551da902eb55fd507da93e79",
+      "provider": "Coding Bee Academy",
+      "counts": {
+        "fit": 1888,
+        "validation": 286,
+        "test": 47,
+        "purged": 16
+      }
+    },
+    {
+      "path": "data/splits/outer_kodekiddo.json",
+      "sha256": "1f77a2f876189a97d2196d82d4901cd79806d5a8ac6da103f38f75395d2a793d",
+      "provider": "KodeKiddo",
+      "counts": {
+        "fit": 1790,
+        "validation": 179,
+        "test": 245,
+        "purged": 23
+      }
+    },
+    {
+      "path": "data/splits/outer_koding_akademi.json",
+      "sha256": "e4c6006739adb7543582250c66bbb80375f1311843ee87b729699d7a5e502693",
+      "provider": "Koding Akademi",
+      "counts": {
+        "fit": 1015,
+        "validation": 515,
+        "test": 675,
+        "purged": 32
+      }
+    },
+    {
+      "path": "data/splits/outer_koding_next.json",
+      "sha256": "3b7433b4c2e536357f9dc9fc283b6eea7841a4c566ba687a13a6ad55a7c0c594",
+      "provider": "Koding Next",
+      "counts": {
+        "fit": 1133,
+        "validation": 132,
+        "test": 943,
+        "purged": 29
+      }
+    },
+    {
+      "path": "data/splits/outer_timedoor_academy.json",
+      "sha256": "409ccbaf6e02bc405fe54b2a7e893bfa223f4ce68c1c6025086f0ffe19c82682",
+      "provider": "Timedoor Academy",
+      "counts": {
+        "fit": 1729,
+        "validation": 314,
+        "test": 163,
+        "purged": 31
+      }
+    }
+  ]
+}

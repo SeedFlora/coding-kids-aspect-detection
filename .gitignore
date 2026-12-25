@@ -1,0 +1,56 @@
+# Python & environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+.hf_cache/
+.cache/
+
+# Withheld raw review texts, private annotations, and large binary artifacts
+data/
+raw/
+processed/
+*reviews*.jsonl
+*segments*.jsonl
+*gold*.jsonl
+*sample60*.csv
+*answer_key*.jsonl
+*.npy
+*.joblib
+*.pt
+*.pth
+*.safetensors
+*.pkl
+*.pickle
+*.zip
+*.log
+
+# Manuscripts, drafts, reviewer correspondence, and Turnitin outputs stay local
+manuscripts/
+manuscript/
+paper/
+papers/
+conference_manuscripts/
+revisions/
+response/
+turnitin/
+presentation/
+*.tex
+*.bib
+*.bbl
+*.aux
+*.pdf
+*.docx
+*.pptx
+
+# Secrets & local configs
+.env
+.env.*
+*.credential.xml
+*.credentials.json
+*.key
+*.pem

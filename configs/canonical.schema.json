@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:coding-kids:canonical-review:v1",
+  "title": "Canonical eligible review, verified overlay v1",
+  "type": "object",
+  "required": ["review_id", "provider", "branch_key", "text_raw", "text_model", "text_entity_masked", "text_sha256", "duplicate_family", "embedding_analysis_text", "embedding_row_index", "aspects_verified", "aspect_polarities_verified", "gold_status", "analysis_eligible", "supervised_evaluation_eligible", "legacy_annotation_status"],
+  "properties": {
+    "review_id": {"type": "string", "minLength": 1},
+    "provider": {"enum": ["Codero", "Coding Bee Academy", "KodeKiddo", "Koding Akademi", "Koding Next", "Timedoor Academy"]},
+    "branch_key": {"type": "string", "minLength": 1},
+    "text_raw": {"type": "string"},
+    "text_model": {"type": "string"},
+    "text_entity_masked": {"type": "string"},
+    "embedding_analysis_text": {"type": "string"},
+    "text_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "duplicate_family": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "embedding_row_index": {"type": "integer", "minimum": 0, "maximum": 2253},
+    "aspects_verified": {"type": "array", "uniqueItems": true, "items": {"enum": ["admin_service_communication", "age_level_fit", "billing_record_accuracy", "content_structure", "events_competitions", "general_experience", "learning_outcomes", "location_access", "parent_progress_reporting", "physical_environment", "price_value_promotions", "progression_pace", "safety_supervision", "scheduling_availability", "student_engagement", "teacher_care", "teacher_general", "teacher_quality", "teaching_method", "tools_technology", "trial_enrollment"]}},
+    "aspect_polarities_verified": {"type": "array", "uniqueItems": true, "items": {"type": "string", "pattern": "^[a-z_]+__(positif|negatif|netral)$"}},
+    "gold_status": {"enum": ["HUMAN_VERIFIED", "NO_ACTIVE_LABEL"]},
+    "analysis_eligible": {"const": true},
+    "supervised_evaluation_eligible": {"type": "boolean"},
+    "legacy_annotation_status": {"type": "array", "items": {"type": "string"}},
+    "rating_metadata_only": {"type": ["number", "null"]},
+    "near_duplicate_group": {"type": ["string", "null"]}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"supervised_evaluation_eligible": {"const": true}}},
+      "then": {"properties": {"gold_status": {"const": "HUMAN_VERIFIED"}, "aspects_verified": {"minItems": 1}, "aspect_polarities_verified": {"minItems": 1}}},
+      "else": {"properties": {"gold_status": {"const": "NO_ACTIVE_LABEL"}, "aspects_verified": {"maxItems": 0}, "aspect_polarities_verified": {"maxItems": 0}}}
+    }
+  ]
+}

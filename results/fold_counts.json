@@ -1,0 +1,200 @@
+[
+  {
+    "provider": "Codero",
+    "fold": "codero",
+    "test": 164,
+    "fit": 1708,
+    "fit_mlros": 2562,
+    "validation": 336,
+    "purged": 29,
+    "test_group_support": {
+      "curriculum_and_programs": 65,
+      "facilities_and_environment": 46,
+      "general_experience": 86,
+      "learner_experience": 77,
+      "service_ops_and_value": 33,
+      "teaching_and_instructors": 55
+    },
+    "fit_group_support": {
+      "curriculum_and_programs": 464,
+      "facilities_and_environment": 535,
+      "general_experience": 972,
+      "learner_experience": 919,
+      "service_ops_and_value": 383,
+      "teaching_and_instructors": 767
+    },
+    "val_group_support": {
+      "curriculum_and_programs": 51,
+      "facilities_and_environment": 111,
+      "general_experience": 191,
+      "learner_experience": 199,
+      "service_ops_and_value": 81,
+      "teaching_and_instructors": 153
+    }
+  },
+  {
+    "provider": "Coding Bee Academy",
+    "fold": "coding_bee_academy",
+    "test": 47,
+    "fit": 1888,
+    "fit_mlros": 2832,
+    "validation": 286,
+    "purged": 16,
+    "test_group_support": {
+      "curriculum_and_programs": 8,
+      "facilities_and_environment": 10,
+      "general_experience": 30,
+      "learner_experience": 23,
+      "service_ops_and_value": 2,
+      "teaching_and_instructors": 17
+    },
+    "fit_group_support": {
+      "curriculum_and_programs": 481,
+      "facilities_and_environment": 596,
+      "general_experience": 1055,
+      "learner_experience": 1026,
+      "service_ops_and_value": 439,
+      "teaching_and_instructors": 838
+    },
+    "val_group_support": {
+      "curriculum_and_programs": 90,
+      "facilities_and_environment": 86,
+      "general_experience": 176,
+      "learner_experience": 147,
+      "service_ops_and_value": 56,
+      "teaching_and_instructors": 120
+    }
+  },
+  {
+    "provider": "KodeKiddo",
+    "fold": "kodekiddo",
+    "test": 245,
+    "fit": 1790,
+    "fit_mlros": 2685,
+    "validation": 179,
+    "purged": 23,
+    "test_group_support": {
+      "curriculum_and_programs": 42,
+      "facilities_and_environment": 59,
+      "general_experience": 144,
+      "learner_experience": 113,
+      "service_ops_and_value": 40,
+      "teaching_and_instructors": 86
+    },
+    "fit_group_support": {
+      "curriculum_and_programs": 491,
+      "facilities_and_environment": 560,
+      "general_experience": 1015,
+      "learner_experience": 991,
+      "service_ops_and_value": 422,
+      "teaching_and_instructors": 808
+    },
+    "val_group_support": {
+      "curriculum_and_programs": 47,
+      "facilities_and_environment": 73,
+      "general_experience": 92,
+      "learner_experience": 95,
+      "service_ops_and_value": 35,
+      "teaching_and_instructors": 81
+    }
+  },
+  {
+    "provider": "Koding Akademi",
+    "fold": "koding_akademi",
+    "test": 675,
+    "fit": 1015,
+    "fit_mlros": 1523,
+    "validation": 515,
+    "purged": 32,
+    "test_group_support": {
+      "curriculum_and_programs": 265,
+      "facilities_and_environment": 168,
+      "general_experience": 365,
+      "learner_experience": 383,
+      "service_ops_and_value": 107,
+      "teaching_and_instructors": 284
+    },
+    "fit_group_support": {
+      "curriculum_and_programs": 215,
+      "facilities_and_environment": 341,
+      "general_experience": 574,
+      "learner_experience": 529,
+      "service_ops_and_value": 217,
+      "teaching_and_instructors": 442
+    },
+    "val_group_support": {
+      "curriculum_and_programs": 100,
+      "facilities_and_environment": 183,
+      "general_experience": 306,
+      "learner_experience": 284,
+      "service_ops_and_value": 173,
+      "teaching_and_instructors": 249
+    }
+  },
+  {
+    "provider": "Koding Next",
+    "fold": "koding_next",
+    "test": 943,
+    "fit": 1133,
+    "fit_mlros": 1699,
+    "validation": 132,
+    "purged": 29,
+    "test_group_support": {
+      "curriculum_and_programs": 167,
+      "facilities_and_environment": 346,
+      "general_experience": 563,
+      "learner_experience": 512,
+      "service_ops_and_value": 248,
+      "teaching_and_instructors": 441
+    },
+    "fit_group_support": {
+      "curriculum_and_programs": 370,
+      "facilities_and_environment": 309,
+      "general_experience": 619,
+      "learner_experience": 603,
+      "service_ops_and_value": 222,
+      "teaching_and_instructors": 465
+    },
+    "val_group_support": {
+      "curriculum_and_programs": 42,
+      "facilities_and_environment": 37,
+      "general_experience": 69,
+      "learner_experience": 78,
+      "service_ops_and_value": 27,
+      "teaching_and_instructors": 67
+    }
+  },
+  {
+    "provider": "Timedoor Academy",
+    "fold": "timedoor_academy",
+    "test": 163,
+    "fit": 1729,
+    "fit_mlros": 2593,
+    "validation": 314,
+    "purged": 31,
+    "test_group_support": {
+      "curriculum_and_programs": 33,
+      "facilities_and_environment": 63,
+      "general_experience": 84,
+      "learner_experience": 93,
+      "service_ops_and_value": 67,
+      "teaching_and_instructors": 92
+    },
+    "fit_group_support": {
+      "curriculum_and_programs": 492,
+      "facilities_and_environment": 503,
+      "general_experience": 989,
+      "learner_experience": 913,
+      "service_ops_and_value": 349,
+      "teaching_and_instructors": 744
+    },
+    "val_group_support": {
+      "curriculum_and_programs": 55,
+      "facilities_and_environment": 126,
+      "general_experience": 171,
+      "learner_experience": 192,
+      "service_ops_and_value": 81,
+      "teaching_and_instructors": 137
+    }
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "benchmark": "6_consolidated_majority_aspect_groups",
+  "labels_21_path": "configs/label_map_21.json",
+  "entity_masks_path": "masking/entity_masks.json",
+  "split_manifest_path": "splits/SPLIT_MANIFEST.json",
+  "split_glob": "splits/outer_*.json",
+  "seed": 42,
+  "deterministic_solver": "lbfgs",
+  "threads": 1,
+  "ngram_ranges": [[1, 1], [1, 2]],
+  "min_df": [1, 2],
+  "C_extended": [0.1, 1.0, 10.0, 30.0, 100.0, 300.0, 1000.0],
+  "C_narrow_audit": [0.1, 1.0, 10.0],
+  "max_features": 30000,
+  "max_iter": 1000,
+  "tol": 0.000001,
+  "threshold_grid": [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],
+  "per_label_min_positive": 10,
+  "per_label_min_negative": 10,
+  "mlros_max_ratio": 0.5,
+  "mlros_seed": 42,
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 20261016,
+  "primary_masking_contrast": {
+    "a": "B1_raw_unweighted_global",
+    "b": "B1_masked_unweighted_global",
+    "effect": "b_minus_a"
+  },
+  "transformer_comparators": {
+    "B3a": {
+      "model_name": "indobenchmark/indobert-base-p1",
+      "pooling": "cls",
+      "independent_of_labeling_pipeline": true
+    },
+    "B3b": {
+      "model_name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "pooling": "mean",
+      "independent_of_labeling_pipeline": false
+    }
+  }
+}

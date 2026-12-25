@@ -1,0 +1,779 @@
+{
+  "B1_masking_unweighted_dup": {
+    "contrast": "B1_masked_unweighted_global minus B1_raw_unweighted_global",
+    "estimand": "equal-provider mean test micro-F1 difference, conditional on six observed providers",
+    "resampling_unit": "duplicate_family",
+    "resampling_method": "single global multinomial family resample shared across providers",
+    "global_clusters": 2189,
+    "zero_provider_draws": 0,
+    "zero_denominator_convention": "micro-F1=0; number of affected draws reported",
+    "replicates": 2000,
+    "seed": 20261016,
+    "point_estimate": 0.0012566080270794606,
+    "percentile_95_ci": [
+      -0.0035427646596889757,
+      0.006686661311431667
+    ],
+    "provider_cluster_counts": [
+      {
+        "provider": "Codero",
+        "clusters": 164,
+        "n": 164,
+        "a_point": 0.9028727770177839,
+        "b_point": 0.9019073569482289,
+        "a_95_ci": [
+          0.8768826014128613,
+          0.9268966525509176
+        ],
+        "b_95_ci": [
+          0.8774661121753681,
+          0.9252499842115235
+        ]
+      },
+      {
+        "provider": "Coding Bee Academy",
+        "clusters": 47,
+        "n": 47,
+        "a_point": 0.88268156424581,
+        "b_point": 0.8901098901098901,
+        "a_95_ci": [
+          0.8225745046667758,
+          0.934231886534518
+        ],
+        "b_95_ci": [
+          0.8341034755134281,
+          0.9387803008527354
+        ]
+      },
+      {
+        "provider": "KodeKiddo",
+        "clusters": 236,
+        "n": 245,
+        "a_point": 0.869287991498406,
+        "b_point": 0.8700102354145343,
+        "a_95_ci": [
+          0.8449287503490587,
+          0.8917070968943577
+        ],
+        "b_95_ci": [
+          0.8454009468226336,
+          0.8918673842863383
+        ]
+      },
+      {
+        "provider": "Koding Akademi",
+        "clusters": 669,
+        "n": 675,
+        "a_point": 0.8481357987268869,
+        "b_point": 0.8511670203091846,
+        "a_95_ci": [
+          0.8347985853178939,
+          0.8606180696034507
+        ],
+        "b_95_ci": [
+          0.8375891859237565,
+          0.8632178890698804
+        ]
+      },
+      {
+        "provider": "Koding Next",
+        "clusters": 929,
+        "n": 943,
+        "a_point": 0.8709390298175345,
+        "b_point": 0.8680259914855478,
+        "a_95_ci": [
+          0.8610205380013818,
+          0.8809547587343859
+        ],
+        "b_95_ci": [
+          0.8576099203241221,
+          0.8784617909562328
+        ]
+      },
+      {
+        "provider": "Timedoor Academy",
+        "clusters": 163,
+        "n": 163,
+        "a_point": 0.8979118329466357,
+        "b_point": 0.8981481481481481,
+        "a_95_ci": [
+          0.8753139023826048,
+          0.9204154543702331
+        ],
+        "b_95_ci": [
+          0.8748382447497491,
+          0.9202172614213787
+        ]
+      }
+    ],
+    "stochastic_seed_aggregation": "not applicable; deterministic single fits",
+    "multiplicity": "one prespecified primary contrast; branch analysis is sensitivity, other ablations descriptive",
+    "scope": "Does not sample unseen providers or quantify training-set/model-selection uncertainty."
+  },
+  "B1_masking_unweighted_branch": {
+    "contrast": "B1_masked_unweighted_global minus B1_raw_unweighted_global",
+    "estimand": "equal-provider mean test micro-F1 difference, conditional on six observed providers",
+    "resampling_unit": "branch_key",
+    "resampling_method": "provider-stratified branch resampling",
+    "global_clusters": 62,
+    "zero_provider_draws": 0,
+    "zero_denominator_convention": "micro-F1=0; number of affected draws reported",
+    "replicates": 2000,
+    "seed": 20261016,
+    "point_estimate": 0.0012566080270794606,
+    "percentile_95_ci": [
+      -0.002300597861895631,
+      0.005558207147469778
+    ],
+    "provider_cluster_counts": [
+      {
+        "provider": "Codero",
+        "clusters": 8,
+        "n": 164,
+        "a_point": 0.9028727770177839,
+        "b_point": 0.9019073569482289,
+        "a_95_ci": [
+          0.879429567131328,
+          0.9230769230769231
+        ],
+        "b_95_ci": [
+          0.8881109257714762,
+          0.9178305808336141
+        ]
+      },
+      {
+        "provider": "Coding Bee Academy",
+        "clusters": 1,
+        "n": 47,
+        "a_point": 0.88268156424581,
+        "b_point": 0.8901098901098901,
+        "a_95_ci": [
+          0.88268156424581,
+          0.88268156424581
+        ],
+        "b_95_ci": [
+          0.8901098901098901,
+          0.8901098901098901
+        ]
+      },
+      {
+        "provider": "KodeKiddo",
+        "clusters": 20,
+        "n": 245,
+        "a_point": 0.869287991498406,
+        "b_point": 0.8700102354145343,
+        "a_95_ci": [
+          0.8428021369353916,
+          0.8928624469589816
+        ],
+        "b_95_ci": [
+          0.8469627278994033,
+          0.8914305929919137
+        ]
+      },
+      {
+        "provider": "Koding Akademi",
+        "clusters": 7,
+        "n": 675,
+        "a_point": 0.8481357987268869,
+        "b_point": 0.8511670203091846,
+        "a_95_ci": [
+          0.838841009993762,
+          0.8666369929109461
+        ],
+        "b_95_ci": [
+          0.836726209689529,
+          0.8699012451696007
+        ]
+      },
+      {
+        "provider": "Koding Next",
+        "clusters": 24,
+        "n": 943,
+        "a_point": 0.8709390298175345,
+        "b_point": 0.8680259914855478,
+        "a_95_ci": [
+          0.8576026020071565,
+          0.8857759497346186
+        ],
+        "b_95_ci": [
+          0.8544622068206682,
+          0.8817364511208009
+        ]
+      },
+      {
+        "provider": "Timedoor Academy",
+        "clusters": 2,
+        "n": 163,
+        "a_point": 0.8979118329466357,
+        "b_point": 0.8981481481481481,
+        "a_95_ci": [
+          0.86084142394822,
+          0.918625678119349
+        ],
+        "b_95_ci": [
+          0.8701298701298701,
+          0.9136690647482014
+        ]
+      }
+    ],
+    "stochastic_seed_aggregation": "not applicable; deterministic single fits",
+    "multiplicity": "one prespecified primary contrast; branch analysis is sensitivity, other ablations descriptive",
+    "scope": "Does not sample unseen providers or quantify training-set/model-selection uncertainty."
+  },
+  "B1_masking_Cmax10_dup": {
+    "contrast": "B1_masked_unweighted_global_Cmax10 minus B1_raw_unweighted_global_Cmax10",
+    "estimand": "equal-provider mean test micro-F1 difference, conditional on six observed providers",
+    "resampling_unit": "duplicate_family",
+    "resampling_method": "single global multinomial family resample shared across providers",
+    "global_clusters": 2189,
+    "zero_provider_draws": 0,
+    "zero_denominator_convention": "micro-F1=0; number of affected draws reported",
+    "replicates": 2000,
+    "seed": 20261016,
+    "point_estimate": -0.0012727783661670526,
+    "percentile_95_ci": [
+      -0.005484022239791495,
+      0.002811528800718987
+    ],
+    "provider_cluster_counts": [
+      {
+        "provider": "Codero",
+        "clusters": 164,
+        "n": 164,
+        "a_point": 0.8991825613079019,
+        "b_point": 0.8967391304347826,
+        "a_95_ci": [
+          0.873053419755632,
+          0.9230769230769231
+        ],
+        "b_95_ci": [
+          0.8712606658709942,
+          0.9198436709483985
+        ]
+      },
+      {
+        "provider": "Coding Bee Academy",
+        "clusters": 47,
+        "n": 47,
+        "a_point": 0.88268156424581,
+        "b_point": 0.8839779005524862,
+        "a_95_ci": [
+          0.8225745046667758,
+          0.934231886534518
+        ],
+        "b_95_ci": [
+          0.8263353889236452,
+          0.9333333333333333
+        ]
+      },
+      {
+        "provider": "KodeKiddo",
+        "clusters": 236,
+        "n": 245,
+        "a_point": 0.8591836734693877,
+        "b_point": 0.8620689655172413,
+        "a_95_ci": [
+          0.8338554798219462,
+          0.8821448412698413
+        ],
+        "b_95_ci": [
+          0.83795227662474,
+          0.8845023457933463
+        ]
+      },
+      {
+        "provider": "Koding Akademi",
+        "clusters": 669,
+        "n": 675,
+        "a_point": 0.8409831211134142,
+        "b_point": 0.8379888268156425,
+        "a_95_ci": [
+          0.8269550560672254,
+          0.8539726056139743
+        ],
+        "b_95_ci": [
+          0.8244250017466875,
+          0.8503909461568147
+        ]
+      },
+      {
+        "provider": "Koding Next",
+        "clusters": 929,
+        "n": 943,
+        "a_point": 0.8704892627850344,
+        "b_point": 0.8686958453676961,
+        "a_95_ci": [
+          0.8599770710008401,
+          0.8808025950769863
+        ],
+        "b_95_ci": [
+          0.8578920055494273,
+          0.8791351422882961
+        ]
+      },
+      {
+        "provider": "Timedoor Academy",
+        "clusters": 163,
+        "n": 163,
+        "a_point": 0.8967889908256881,
+        "b_point": 0.8922018348623854,
+        "a_95_ci": [
+          0.8743832692853274,
+          0.9185255221851439
+        ],
+        "b_95_ci": [
+          0.8693737936510109,
+          0.9146074266922444
+        ]
+      }
+    ],
+    "stochastic_seed_aggregation": "not applicable; deterministic single fits",
+    "multiplicity": "one prespecified primary contrast; branch analysis is sensitivity, other ablations descriptive",
+    "scope": "Does not sample unseen providers or quantify training-set/model-selection uncertainty."
+  },
+  "B2_new_masking_unweighted_dup": {
+    "contrast": "B2_new_masked_unweighted_global minus B2_new_raw_unweighted_global",
+    "estimand": "equal-provider mean test micro-F1 difference, conditional on six observed providers",
+    "resampling_unit": "duplicate_family",
+    "resampling_method": "single global multinomial family resample shared across providers",
+    "global_clusters": 2189,
+    "zero_provider_draws": 0,
+    "zero_denominator_convention": "micro-F1=0; number of affected draws reported",
+    "replicates": 2000,
+    "seed": 20261016,
+    "point_estimate": 0.01167884418749443,
+    "percentile_95_ci": [
+      0.00453992142260772,
+      0.018989549910954254
+    ],
+    "provider_cluster_counts": [
+      {
+        "provider": "Codero",
+        "clusters": 164,
+        "n": 164,
+        "a_point": 0.8461538461538461,
+        "b_point": 0.8605577689243028,
+        "a_95_ci": [
+          0.818047195622435,
+          0.8727706739582706
+        ],
+        "b_95_ci": [
+          0.8336952745251974,
+          0.8880226934523809
+        ]
+      },
+      {
+        "provider": "Coding Bee Academy",
+        "clusters": 47,
+        "n": 47,
+        "a_point": 0.8444444444444444,
+        "b_point": 0.8700564971751412,
+        "a_95_ci": [
+          0.793376204215365,
+          0.8939411395056556
+        ],
+        "b_95_ci": [
+          0.8172010228166798,
+          0.9166666666666666
+        ]
+      },
+      {
+        "provider": "KodeKiddo",
+        "clusters": 236,
+        "n": 245,
+        "a_point": 0.8033298647242456,
+        "b_point": 0.8017334777898159,
+        "a_95_ci": [
+          0.7721376689448037,
+          0.8326570877572212
+        ],
+        "b_95_ci": [
+          0.7690582321941464,
+          0.8319429744954229
+        ]
+      },
+      {
+        "provider": "Koding Akademi",
+        "clusters": 669,
+        "n": 675,
+        "a_point": 0.819366852886406,
+        "b_point": 0.8334357713583282,
+        "a_95_ci": [
+          0.8050185598020179,
+          0.8336518564229147
+        ],
+        "b_95_ci": [
+          0.8197421696824433,
+          0.8471936531191003
+        ]
+      },
+      {
+        "provider": "Koding Next",
+        "clusters": 929,
+        "n": 943,
+        "a_point": 0.8147132739319168,
+        "b_point": 0.825696316262354,
+        "a_95_ci": [
+          0.8027891821440208,
+          0.8261379496848362
+        ],
+        "b_95_ci": [
+          0.8132620692649711,
+          0.8372205531512813
+        ]
+      },
+      {
+        "provider": "Timedoor Academy",
+        "clusters": 163,
+        "n": 163,
+        "a_point": 0.8282608695652174,
+        "b_point": 0.8348623853211009,
+        "a_95_ci": [
+          0.801751296716231,
+          0.8529093715319679
+        ],
+        "b_95_ci": [
+          0.8082730471498945,
+          0.8604125591547698
+        ]
+      }
+    ],
+    "stochastic_seed_aggregation": "not applicable; deterministic single fits",
+    "multiplicity": "one prespecified primary contrast; branch analysis is sensitivity, other ablations descriptive",
+    "scope": "Does not sample unseen providers or quantify training-set/model-selection uncertainty."
+  },
+  "B1_weighted_vs_unweighted_dup": {
+    "contrast": "B1_raw_weighted_global minus B1_raw_unweighted_global",
+    "estimand": "equal-provider mean test micro-F1 difference, conditional on six observed providers",
+    "resampling_unit": "duplicate_family",
+    "resampling_method": "single global multinomial family resample shared across providers",
+    "global_clusters": 2189,
+    "zero_provider_draws": 0,
+    "zero_denominator_convention": "micro-F1=0; number of affected draws reported",
+    "replicates": 2000,
+    "seed": 20261016,
+    "point_estimate": -0.004553843427278141,
+    "percentile_95_ci": [
+      -0.009723443511882998,
+      0.0003401729073226375
+    ],
+    "provider_cluster_counts": [
+      {
+        "provider": "Codero",
+        "clusters": 164,
+        "n": 164,
+        "a_point": 0.9028727770177839,
+        "b_point": 0.9006802721088435,
+        "a_95_ci": [
+          0.8768826014128613,
+          0.9268966525509176
+        ],
+        "b_95_ci": [
+          0.8753379251396426,
+          0.9248906292568713
+        ]
+      },
+      {
+        "provider": "Coding Bee Academy",
+        "clusters": 47,
+        "n": 47,
+        "a_point": 0.88268156424581,
+        "b_point": 0.8685714285714285,
+        "a_95_ci": [
+          0.8225745046667758,
+          0.934231886534518
+        ],
+        "b_95_ci": [
+          0.8070101724900486,
+          0.921875
+        ]
+      },
+      {
+        "provider": "KodeKiddo",
+        "clusters": 236,
+        "n": 245,
+        "a_point": 0.869287991498406,
+        "b_point": 0.8648068669527897,
+        "a_95_ci": [
+          0.8449287503490587,
+          0.8917070968943577
+        ],
+        "b_95_ci": [
+          0.8393423170106283,
+          0.8878250516575477
+        ]
+      },
+      {
+        "provider": "Koding Akademi",
+        "clusters": 669,
+        "n": 675,
+        "a_point": 0.8481357987268869,
+        "b_point": 0.8551039404281725,
+        "a_95_ci": [
+          0.8347985853178939,
+          0.8606180696034507
+        ],
+        "b_95_ci": [
+          0.8413093291931139,
+          0.8676065207317472
+        ]
+      },
+      {
+        "provider": "Koding Next",
+        "clusters": 929,
+        "n": 943,
+        "a_point": 0.8709390298175345,
+        "b_point": 0.8725683060109289,
+        "a_95_ci": [
+          0.8610205380013818,
+          0.8809547587343859
+        ],
+        "b_95_ci": [
+          0.8623757870496239,
+          0.8827659590930161
+        ]
+      },
+      {
+        "provider": "Timedoor Academy",
+        "clusters": 163,
+        "n": 163,
+        "a_point": 0.8979118329466357,
+        "b_point": 0.8827751196172249,
+        "a_95_ci": [
+          0.8753139023826048,
+          0.9204154543702331
+        ],
+        "b_95_ci": [
+          0.8592280601921147,
+          0.9056651783570983
+        ]
+      }
+    ],
+    "stochastic_seed_aggregation": "not applicable; deterministic single fits",
+    "multiplicity": "one prespecified primary contrast; branch analysis is sensitivity, other ablations descriptive",
+    "scope": "Does not sample unseen providers or quantify training-set/model-selection uncertainty."
+  },
+  "B1_mlros_vs_unweighted_dup": {
+    "contrast": "B1_raw_mlros_global minus B1_raw_unweighted_global",
+    "estimand": "equal-provider mean test micro-F1 difference, conditional on six observed providers",
+    "resampling_unit": "duplicate_family",
+    "resampling_method": "single global multinomial family resample shared across providers",
+    "global_clusters": 2189,
+    "zero_provider_draws": 0,
+    "zero_denominator_convention": "micro-F1=0; number of affected draws reported",
+    "replicates": 2000,
+    "seed": 20261016,
+    "point_estimate": -0.0013917291971534684,
+    "percentile_95_ci": [
+      -0.007706132855616253,
+      0.005141190325916484
+    ],
+    "provider_cluster_counts": [
+      {
+        "provider": "Codero",
+        "clusters": 164,
+        "n": 164,
+        "a_point": 0.9028727770177839,
+        "b_point": 0.8979591836734694,
+        "a_95_ci": [
+          0.8768826014128613,
+          0.9268966525509176
+        ],
+        "b_95_ci": [
+          0.8724241375331718,
+          0.9221109409842787
+        ]
+      },
+      {
+        "provider": "Coding Bee Academy",
+        "clusters": 47,
+        "n": 47,
+        "a_point": 0.88268156424581,
+        "b_point": 0.8876404494382022,
+        "a_95_ci": [
+          0.8225745046667758,
+          0.934231886534518
+        ],
+        "b_95_ci": [
+          0.8260869565217391,
+          0.9418004798818752
+        ]
+      },
+      {
+        "provider": "KodeKiddo",
+        "clusters": 236,
+        "n": 245,
+        "a_point": 0.869287991498406,
+        "b_point": 0.8617363344051447,
+        "a_95_ci": [
+          0.8449287503490587,
+          0.8917070968943577
+        ],
+        "b_95_ci": [
+          0.8362156663275687,
+          0.8862144420131292
+        ]
+      },
+      {
+        "provider": "Koding Akademi",
+        "clusters": 669,
+        "n": 675,
+        "a_point": 0.8481357987268869,
+        "b_point": 0.8531645569620253,
+        "a_95_ci": [
+          0.8347985853178939,
+          0.8606180696034507
+        ],
+        "b_95_ci": [
+          0.8392533493571845,
+          0.8659868733913084
+        ]
+      },
+      {
+        "provider": "Koding Next",
+        "clusters": 929,
+        "n": 943,
+        "a_point": 0.8709390298175345,
+        "b_point": 0.8686691515018636,
+        "a_95_ci": [
+          0.8610205380013818,
+          0.8809547587343859
+        ],
+        "b_95_ci": [
+          0.8578742897513755,
+          0.8794968817178456
+        ]
+      },
+      {
+        "provider": "Timedoor Academy",
+        "clusters": 163,
+        "n": 163,
+        "a_point": 0.8979118329466357,
+        "b_point": 0.8943089430894309,
+        "a_95_ci": [
+          0.8753139023826048,
+          0.9204154543702331
+        ],
+        "b_95_ci": [
+          0.8717331295794927,
+          0.9161122804003264
+        ]
+      }
+    ],
+    "stochastic_seed_aggregation": "not applicable; deterministic single fits",
+    "multiplicity": "one prespecified primary contrast; branch analysis is sensitivity, other ablations descriptive",
+    "scope": "Does not sample unseen providers or quantify training-set/model-selection uncertainty."
+  },
+  "B1_mlros_vs_weighted_dup": {
+    "contrast": "B1_raw_mlros_global minus B1_raw_weighted_global",
+    "estimand": "equal-provider mean test micro-F1 difference, conditional on six observed providers",
+    "resampling_unit": "duplicate_family",
+    "resampling_method": "single global multinomial family resample shared across providers",
+    "global_clusters": 2189,
+    "zero_provider_draws": 0,
+    "zero_denominator_convention": "micro-F1=0; number of affected draws reported",
+    "replicates": 2000,
+    "seed": 20261016,
+    "point_estimate": 0.003162114230124672,
+    "percentile_95_ci": [
+      -0.002678941879817494,
+      0.009603340584522993
+    ],
+    "provider_cluster_counts": [
+      {
+        "provider": "Codero",
+        "clusters": 164,
+        "n": 164,
+        "a_point": 0.9006802721088435,
+        "b_point": 0.8979591836734694,
+        "a_95_ci": [
+          0.8753379251396426,
+          0.9248906292568713
+        ],
+        "b_95_ci": [
+          0.8724241375331718,
+          0.9221109409842787
+        ]
+      },
+      {
+        "provider": "Coding Bee Academy",
+        "clusters": 47,
+        "n": 47,
+        "a_point": 0.8685714285714285,
+        "b_point": 0.8876404494382022,
+        "a_95_ci": [
+          0.8070101724900486,
+          0.921875
+        ],
+        "b_95_ci": [
+          0.8260869565217391,
+          0.9418004798818752
+        ]
+      },
+      {
+        "provider": "KodeKiddo",
+        "clusters": 236,
+        "n": 245,
+        "a_point": 0.8648068669527897,
+        "b_point": 0.8617363344051447,
+        "a_95_ci": [
+          0.8393423170106283,
+          0.8878250516575477
+        ],
+        "b_95_ci": [
+          0.8362156663275687,
+          0.8862144420131292
+        ]
+      },
+      {
+        "provider": "Koding Akademi",
+        "clusters": 669,
+        "n": 675,
+        "a_point": 0.8551039404281725,
+        "b_point": 0.8531645569620253,
+        "a_95_ci": [
+          0.8413093291931139,
+          0.8676065207317472
+        ],
+        "b_95_ci": [
+          0.8392533493571845,
+          0.8659868733913084
+        ]
+      },
+      {
+        "provider": "Koding Next",
+        "clusters": 929,
+        "n": 943,
+        "a_point": 0.8725683060109289,
+        "b_point": 0.8686691515018636,
+        "a_95_ci": [
+          0.8623757870496239,
+          0.8827659590930161
+        ],
+        "b_95_ci": [
+          0.8578742897513755,
+          0.8794968817178456
+        ]
+      },
+      {
+        "provider": "Timedoor Academy",
+        "clusters": 163,
+        "n": 163,
+        "a_point": 0.8827751196172249,
+        "b_point": 0.8943089430894309,
+        "a_95_ci": [
+          0.8592280601921147,
+          0.9056651783570983
+        ],
+        "b_95_ci": [
+          0.8717331295794927,
+          0.9161122804003264
+        ]
+      }
+    ],
+    "stochastic_seed_aggregation": "not applicable; deterministic single fits",
+    "multiplicity": "one prespecified primary contrast; branch analysis is sensitivity, other ablations descriptive",
+    "scope": "Does not sample unseen providers or quantify training-set/model-selection uncertainty."
+  }
+}

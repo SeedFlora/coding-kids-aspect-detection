@@ -1,0 +1,55 @@
+{
+  "n_supervised_reviews": 2237,
+  "n_groups": 6,
+  "total_positives": 5217,
+  "label_cardinality": 2.3321412606168974,
+  "label_median": 2,
+  "label_max": 6,
+  "multi_label_reviews": 1513,
+  "multi_label_share": 0.6763522574877068,
+  "single_label_reviews": 724,
+  "group_map": {
+    "curriculum_and_programs": [
+      "content_structure",
+      "age_level_fit",
+      "progression_pace",
+      "events_competitions"
+    ],
+    "facilities_and_environment": [
+      "physical_environment",
+      "location_access",
+      "tools_technology",
+      "safety_supervision"
+    ],
+    "general_experience": [
+      "general_experience"
+    ],
+    "learner_experience": [
+      "student_engagement",
+      "learning_outcomes"
+    ],
+    "service_ops_and_value": [
+      "admin_service_communication",
+      "parent_progress_reporting",
+      "trial_enrollment",
+      "scheduling_availability",
+      "billing_record_accuracy",
+      "price_value_promotions"
+    ],
+    "teaching_and_instructors": [
+      "teacher_care",
+      "teacher_general",
+      "teacher_quality",
+      "teaching_method"
+    ]
+  },
+  "group_support": {
+    "curriculum_and_programs": 580,
+    "facilities_and_environment": 692,
+    "general_experience": 1272,
+    "learner_experience": 1201,
+    "service_ops_and_value": 497,
+    "teaching_and_instructors": 975
+  },
+  "max_min_ratio": 2.5593561368209254
+}

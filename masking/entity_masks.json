@@ -1,0 +1,492 @@
+{
+  "version": "metadata_literal_v1",
+  "selection": "All corpus provider/branch titles and branch-location suffixes, frozen before fitting; not prospective entity-blind preprocessing",
+  "replacements": [
+    [
+      "Timedoor Academy | Kursus Coding, Matematika, Bahasa Inggris di Denpasar Bali, Indonesia",
+      "[LOCATION]"
+    ],
+    [
+      "Koding Akademi Citraland Surabaya | Pusat Belajar Coding dan Robotics",
+      "[LOCATION]"
+    ],
+    [
+      "Timedoor Academy | Kursus Coding, Programming di Surabaya, Gayungan",
+      "[LOCATION]"
+    ],
+    [
+      "Koding Akademi Banyuwangi | Pusat Belajar Coding dan Robotic",
+      "[LOCATION]"
+    ],
+    [
+      "Koding Akademi Sidoarjo | Pusat Belajar Coding dan Robotika",
+      "[LOCATION]"
+    ],
+    [
+      "Koding Akademi Surabaya | Pusat Belajar Coding dan Robotika",
+      "[LOCATION]"
+    ],
+    [
+      "Koding Akademi Gianyar | Pusat Belajar Coding dan Robotika",
+      "[LOCATION]"
+    ],
+    [
+      "Koding Akademi Jember | Pusat Belajar Coding dan Robotika",
+      "[LOCATION]"
+    ],
+    [
+      "Koding Akademi | Pusat Belajar Coding dan Robotics",
+      "[LOCATION]"
+    ],
+    [
+      "CODERO CIBUBUR LEGENDA WISATA - CODING ROBOTIC",
+      "[LOCATION]"
+    ],
+    [
+      "CODERO YOGYAKARTA (IDEAZONE) - CODING ROBOTIC",
+      "[LOCATION]"
+    ],
+    [
+      "KodeKiddo Cipinang Indah, Kids Coding School",
+      "[LOCATION]"
+    ],
+    [
+      "KodeKiddo Gading Serpong, Kids Coding School",
+      "[LOCATION]"
+    ],
+    [
+      "KodeKiddo Surabaya Barat, Kids Coding School",
+      "[LOCATION]"
+    ],
+    [
+      "CODERO BSD WEST VILLAGE - CODING ROBOTIC",
+      "[LOCATION]"
+    ],
+    [
+      "KodeKiddo Denpasar, Kids Coding School",
+      "[LOCATION]"
+    ],
+    [
+      "KodeKiddo Karawaci, Kids Coding School",
+      "[LOCATION]"
+    ],
+    [
+      "KodeKiddo Semarang, Kids Coding School",
+      "[LOCATION]"
+    ],
+    [
+      "KodeKiddo Surabaya, Kids Coding School",
+      "[LOCATION]"
+    ],
+    [
+      "CODERO (Coding and Robotics) Jayapura",
+      "[LOCATION]"
+    ],
+    [
+      "KodeKiddo Cirebon, Kids Coding School",
+      "[LOCATION]"
+    ],
+    [
+      "KodeKiddo Bekasi, Kids Coding School",
+      "[LOCATION]"
+    ],
+    [
+      "CODING ROBOTIC - CODERO BANJARMASIN",
+      "[LOCATION]"
+    ],
+    [
+      "Kodekiddo Jogja - Kelas Coding Anak",
+      "[LOCATION]"
+    ],
+    [
+      "Koding Next Kemayoran (Head Office)",
+      "[LOCATION]"
+    ],
+    [
+      "KodeKiddo BSD - Kids Coding School",
+      "[LOCATION]"
+    ],
+    [
+      "KodeKiddo PIK, Kids Coding School",
+      "[LOCATION]"
+    ],
+    [
+      "KodeKiddo Solo, Kelas Coding Anak",
+      "[LOCATION]"
+    ],
+    [
+      "Koding Next Kota Baru Parahyangan",
+      "[LOCATION]"
+    ],
+    [
+      "CODING ROBOTIC - CODERO SURABAYA",
+      "[LOCATION]"
+    ],
+    [
+      "KodeKiddo Jimbaran - Kids Coding",
+      "[LOCATION]"
+    ],
+    [
+      "CODERO BANDUNG - CODING ROBOTIC",
+      "[LOCATION]"
+    ],
+    [
+      "Coding Bee Academy (PIK Campus)",
+      "[LOCATION]"
+    ],
+    [
+      "CODING ROBOTIC - CODERO BINTARO",
+      "[LOCATION]"
+    ],
+    [
+      "Koding Next Bandung Mekarwangi",
+      "[LOCATION]"
+    ],
+    [
+      "Koding Next Medan Balige 1.0",
+      "[LOCATION]"
+    ],
+    [
+      "Koding Next Bandung Malabar",
+      "[LOCATION]"
+    ],
+    [
+      "Koding Next Gading Serpong",
+      "[LOCATION]"
+    ],
+    [
+      "Koding Next Ciputra World",
+      "[LOCATION]"
+    ],
+    [
+      "Koding Next East Surabaya",
+      "[LOCATION]"
+    ],
+    [
+      "KodeKiddo Cipinang Indah",
+      "[LOCATION]"
+    ],
+    [
+      "Koding Next Medan Cemara",
+      "[LOCATION]"
+    ],
+    [
+      "Codero BSD West Village",
+      "[LOCATION]"
+    ],
+    [
+      "KodeKiddo Permata Buana",
+      "[LOCATION]"
+    ],
+    [
+      "Koding Next Tasikmalaya",
+      "[LOCATION]"
+    ],
+    [
+      "Bali - Denpasar (Head)",
+      "[LOCATION]"
+    ],
+    [
+      "Koding Next Kalimalang",
+      "[LOCATION]"
+    ],
+    [
+      "Koding Next Yogyakarta",
+      "[LOCATION]"
+    ],
+    [
+      "KodeKiddo Banjarmasin",
+      "[LOCATION]"
+    ],
+    [
+      "Koding Next Citraland",
+      "[LOCATION]"
+    ],
+    [
+      "Koding Next Pekanbaru",
+      "[LOCATION]"
+    ],
+    [
+      "Koding Next Samarinda",
+      "[LOCATION]"
+    ],
+    [
+      "Kota Baru Parahyangan",
+      "[LOCATION]"
+    ],
+    [
+      "KodeKiddo Graha Raya",
+      "[LOCATION]"
+    ],
+    [
+      "Koding Next Cikarang",
+      "[LOCATION]"
+    ],
+    [
+      "Koding Next Semarang",
+      "[LOCATION]"
+    ],
+    [
+      "Surabaya - Citraland",
+      "[LOCATION]"
+    ],
+    [
+      "Surabaya - Tenggilis",
+      "[LOCATION]"
+    ],
+    [
+      "KodeKiddo Kepa Duri",
+      "[LOCATION]"
+    ],
+    [
+      "KodeKiddo Pekanbaru",
+      "[LOCATION]"
+    ],
+    [
+      "Koding Next Cilegon",
+      "[LOCATION]"
+    ],
+    [
+      "Bandung Mekarwangi",
+      "[LOCATION]"
+    ],
+    [
+      "Center Banjarmasin",
+      "[LOCATION]"
+    ],
+    [
+      "Coding Bee Academy",
+      "[PROVIDER]"
+    ],
+    [
+      "Gayungan, Surabaya",
+      "[LOCATION]"
+    ],
+    [
+      "KodeKiddo Karawaci",
+      "[LOCATION]"
+    ],
+    [
+      "KodeKiddo Pamulang",
+      "[LOCATION]"
+    ],
+    [
+      "Center Yogyakarta",
+      "[LOCATION]"
+    ],
+    [
+      "Koding Next Batam",
+      "[LOCATION]"
+    ],
+    [
+      "Koding Next Bogor",
+      "[LOCATION]"
+    ],
+    [
+      "Koding Next Pluit",
+      "[LOCATION]"
+    ],
+    [
+      "Koding Next Renon",
+      "[LOCATION]"
+    ],
+    [
+      "Timedoor Academy",
+      "[PROVIDER]"
+    ],
+    [
+      "Bandung Malabar",
+      "[LOCATION]"
+    ],
+    [
+      "Center Surabaya",
+      "[LOCATION]"
+    ],
+    [
+      "Codero Jayapura",
+      "[LOCATION]"
+    ],
+    [
+      "KodeKiddo Tegal",
+      "[LOCATION]"
+    ],
+    [
+      "Koding Next BSD",
+      "[LOCATION]"
+    ],
+    [
+      "Koding Next PIK",
+      "[LOCATION]"
+    ],
+    [
+      "Bali - Gianyar",
+      "[LOCATION]"
+    ],
+    [
+      "Center Bandung",
+      "[LOCATION]"
+    ],
+    [
+      "Center Bintaro",
+      "[LOCATION]"
+    ],
+    [
+      "Codero Cibubur",
+      "[LOCATION]"
+    ],
+    [
+      "Gading Serpong",
+      "[LOCATION]"
+    ],
+    [
+      "Koding Akademi",
+      "[PROVIDER]"
+    ],
+    [
+      "Ciputra World",
+      "[LOCATION]"
+    ],
+    [
+      "East Surabaya",
+      "[LOCATION]"
+    ],
+    [
+      "KodingAkademi",
+      "[PROVIDER]"
+    ],
+    [
+      "Medan Balige",
+      "[LOCATION]"
+    ],
+    [
+      "Medan Cemara",
+      "[LOCATION]"
+    ],
+    [
+      "Banjarmasin",
+      "[LOCATION]"
+    ],
+    [
+      "Koding Next",
+      "[PROVIDER]"
+    ],
+    [
+      "PIK Cordoba",
+      "[LOCATION]"
+    ],
+    [
+      "Renon, Bali",
+      "[LOCATION]"
+    ],
+    [
+      "Tasikmalaya",
+      "[LOCATION]"
+    ],
+    [
+      "Bali Renon",
+      "[LOCATION]"
+    ],
+    [
+      "Banyuwangi",
+      "[LOCATION]"
+    ],
+    [
+      "Coding Bee",
+      "[PROVIDER]"
+    ],
+    [
+      "Kalimalang",
+      "[LOCATION]"
+    ],
+    [
+      "Kode Kiddo",
+      "[PROVIDER]"
+    ],
+    [
+      "KodingNext",
+      "[PROVIDER]"
+    ],
+    [
+      "Yogyakarta",
+      "[LOCATION]"
+    ],
+    [
+      "Citraland",
+      "[LOCATION]"
+    ],
+    [
+      "CodingBee",
+      "[PROVIDER]"
+    ],
+    [
+      "Kemayoran",
+      "[LOCATION]"
+    ],
+    [
+      "KodeKiddo",
+      "[PROVIDER]"
+    ],
+    [
+      "Pekanbaru",
+      "[LOCATION]"
+    ],
+    [
+      "Samarinda",
+      "[LOCATION]"
+    ],
+    [
+      "Cikarang",
+      "[LOCATION]"
+    ],
+    [
+      "PIK (HQ)",
+      "[LOCATION]"
+    ],
+    [
+      "Semarang",
+      "[LOCATION]"
+    ],
+    [
+      "Sidoarjo",
+      "[LOCATION]"
+    ],
+    [
+      "Surabaya",
+      "[LOCATION]"
+    ],
+    [
+      "Bandung",
+      "[LOCATION]"
+    ],
+    [
+      "Bintaro",
+      "[LOCATION]"
+    ],
+    [
+      "Cilegon",
+      "[LOCATION]"
+    ],
+    [
+      "Codero",
+      "[PROVIDER]"
+    ],
+    [
+      "Jember",
+      "[LOCATION]"
+    ],
+    [
+      "Batam",
+      "[LOCATION]"
+    ],
+    [
+      "Bogor",
+      "[LOCATION]"
+    ],
+    [
+      "Pluit",
+      "[LOCATION]"
+    ]
+  ],
+  "historical_embedding_masks_available": false,
+  "historical_embedding_note": "Original mask file not packaged; exact analysis text and hashes available in embedding index. New mask view differs and is not substituted for cached embeddings."
+}
