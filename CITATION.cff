@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this reproducibility package, please cite it using the metadata below."
+title: "Beyond Five-Star Ratings: Data Availability and Reproducibility Package for Cross-Provider Multi-Label Aspect Detection in Children's Coding-Course Reviews"
+version: 1.0.0
+date-released: "2026-12-26"
+license: MIT
+repository-code: "https://github.com/SeedFlora/coding-kids-aspect-detection"
+authors:
+  - family-names: "Novyandi"
+    given-names: "Lavinia Nataniela"
+    affiliation: "Computer Science Department, School of Computer Science, Bina Nusantara University, Jakarta, Indonesia"
+  - family-names: "Juarto"
+    given-names: "Budi"
+    affiliation: "Computer Science Department, School of Computer Science, Bina Nusantara University, Jakarta, Indonesia"
+keywords:
+  - aspect category detection
+  - multi-label classification
+  - cross-domain generalization
+  - online reviews
+  - class imbalance
+  - Indonesian NLP

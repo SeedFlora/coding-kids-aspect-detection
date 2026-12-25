@@ -1,0 +1,26 @@
+{
+  "title": "Beyond Five-Star Ratings: Data Availability and Reproducibility Package for Cross-Provider Multi-Label Aspect Detection in Children's Coding-Course Reviews",
+  "upload_type": "software",
+  "description": "Data availability and reproducibility package containing leakage-controlled leave-one-provider-out split manifests, the frozen entity-masking dictionary (metadata_literal_v1), 21-to-6 aspect consolidation and fit-only ML-ROS code, aggregated evaluation results, a blank blinded re-annotation template with IAA scorer, Python tests, and a verification Dockerfile. Raw Google Maps review texts are withheld to respect platform terms and copyright restrictions.",
+  "creators": [
+    {
+      "name": "Novyandi, Lavinia Nataniela",
+      "affiliation": "Computer Science Department, School of Computer Science, Bina Nusantara University, Jakarta, Indonesia"
+    },
+    {
+      "name": "Juarto, Budi",
+      "affiliation": "Computer Science Department, School of Computer Science, Bina Nusantara University, Jakarta, Indonesia"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "aspect category detection",
+    "multi-label classification",
+    "cross-domain generalization",
+    "online reviews",
+    "class imbalance",
+    "Indonesian NLP",
+    "reproducibility"
+  ],
+  "access_right": "open"
+}
